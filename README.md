@@ -29,7 +29,7 @@ Only these options are supported:
 ```
 
 #### Comparison
-Comparison of time taken to rate all sudokus posted in [Patterns Game 415](http://forum.enjoysudoku.com/post302459.html#p302459) (87 sudokus, including more's):
+Comparison of time taken to rate all sudokus posted in [Patterns Game 415](https://forum.sudoked.com/post302459.html#p302459) (87 sudokus, including more's):
 ```
                         Version     Size            Rating Time
 
